@@ -1,0 +1,9 @@
+# Не передаємо в контекст збірки середовище, кеші, сирі дані й файли розробки
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+data/raw/
+test_*.py
+requirements-dev.txt
+requirements.lock.txt

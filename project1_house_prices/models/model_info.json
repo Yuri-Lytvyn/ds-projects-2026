@@ -1,0 +1,116 @@
+{
+  "model": "Ансамбль XGBoost + LightGBM",
+  "target": "log1p(price)",
+  "features": [
+    "TOT_LVG_AREA",
+    "LND_SQFOOT",
+    "SPEC_FEAT_VAL",
+    "age",
+    "structure_quality",
+    "month_sold",
+    "LATITUDE",
+    "LONGITUDE",
+    "OCEAN_DIST",
+    "WATER_DIST",
+    "CNTR_DIST",
+    "SUBCNTR_DI",
+    "RAIL_DIST",
+    "HWY_DIST",
+    "avno60plus",
+    "log_living_area",
+    "log_land_area",
+    "living_to_land",
+    "ocean_km",
+    "center_km",
+    "rot_45",
+    "rot_m45"
+  ],
+  "interval_80": {
+    "low": -0.13837805441555162,
+    "high": 0.15492824462455723
+  },
+  "test_metrics": {
+    "MAE": 40088.529076015446,
+    "RMSE": 78967.3373956342,
+    "R2": 0.9366726689064822,
+    "MAPE": 9.534658816380084,
+    "MedAPE": 6.199775680376168,
+    "within_10": 67.59956942949408,
+    "within_20": 88.44635809113743,
+    "time_s": 15.1
+  },
+  "neighborhoods": {
+    "Key Biscayne (острів)": {
+      "lat": 25.694,
+      "lon": -80.163,
+      "n_sales": 14,
+      "median_price": 1897550.0
+    },
+    "Coral Gables": {
+      "lat": 25.721,
+      "lon": -80.268,
+      "n_sales": 151,
+      "median_price": 920000.0
+    },
+    "Pinecrest": {
+      "lat": 25.667,
+      "lon": -80.308,
+      "n_sales": 76,
+      "median_price": 939500.0
+    },
+    "Coconut Grove": {
+      "lat": 25.728,
+      "lon": -80.243,
+      "n_sales": 83,
+      "median_price": 650000.0
+    },
+    "Kendall": {
+      "lat": 25.679,
+      "lon": -80.317,
+      "n_sales": 71,
+      "median_price": 750000.0
+    },
+    "Doral": {
+      "lat": 25.819,
+      "lon": -80.355,
+      "n_sales": 36,
+      "median_price": 498700.0
+    },
+    "Little Havana": {
+      "lat": 25.765,
+      "lon": -80.219,
+      "n_sales": 102,
+      "median_price": 414950.0
+    },
+    "North Miami": {
+      "lat": 25.89,
+      "lon": -80.187,
+      "n_sales": 147,
+      "median_price": 269000.0
+    },
+    "Hialeah": {
+      "lat": 25.858,
+      "lon": -80.278,
+      "n_sales": 84,
+      "median_price": 260000.0
+    },
+    "Little Haiti": {
+      "lat": 25.832,
+      "lon": -80.196,
+      "n_sales": 81,
+      "median_price": 205000.0
+    },
+    "Miami Gardens": {
+      "lat": 25.942,
+      "lon": -80.245,
+      "n_sales": 96,
+      "median_price": 195000.0
+    },
+    "Homestead": {
+      "lat": 25.468,
+      "lon": -80.477,
+      "n_sales": 18,
+      "median_price": 147500.0
+    }
+  }
+}

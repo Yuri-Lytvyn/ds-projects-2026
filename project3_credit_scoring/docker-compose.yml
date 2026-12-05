@@ -1,0 +1,20 @@
+# Два контейнери з одного образу: REST API (5002) і сайт Streamlit (8501).
+# Запуск: docker compose up --build    Зупинка: docker compose down
+services:
+  credit-api:
+    build: .
+    image: credit-scoring
+    ports:
+      - "5002:5002"
+    restart: unless-stopped
+
+  credit-ui:
+    build: .                         # той самий образ (друга збірка береться з кешу)
+    image: credit-scoring
+    command: streamlit run streamlit_app.py --server.address=0.0.0.0 --server.port=8501
+    ports:
+      - "8501:8501"
+    depends_on:
+      credit-api:
+        condition: service_healthy   # сайт стартує, коли API пройшов перевірку /health
+    restart: unless-stopped

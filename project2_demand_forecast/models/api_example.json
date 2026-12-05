@@ -1,0 +1,506 @@
+{
+ "daily": [
+  {
+   "FOODS": {
+    "actual": 3921,
+    "forecast": 3913
+   },
+   "HOBBIES": {
+    "actual": 607,
+    "forecast": 577
+   },
+   "HOUSEHOLD": {
+    "actual": 1754,
+    "forecast": 1796
+   },
+   "date": "2016-05-23",
+   "event": null,
+   "snap": 0
+  },
+  {
+   "FOODS": {
+    "actual": 3440,
+    "forecast": 3518
+   },
+   "HOBBIES": {
+    "actual": 494,
+    "forecast": 569
+   },
+   "HOUSEHOLD": {
+    "actual": 1622,
+    "forecast": 1609
+   },
+   "date": "2016-05-24",
+   "event": null,
+   "snap": 0
+  },
+  {
+   "FOODS": {
+    "actual": 3448,
+    "forecast": 3412
+   },
+   "HOBBIES": {
+    "actual": 544,
+    "forecast": 549
+   },
+   "HOUSEHOLD": {
+    "actual": 1534,
+    "forecast": 1496
+   },
+   "date": "2016-05-25",
+   "event": null,
+   "snap": 0
+  },
+  {
+   "FOODS": {
+    "actual": 3642,
+    "forecast": 3311
+   },
+   "HOBBIES": {
+    "actual": 506,
+    "forecast": 549
+   },
+   "HOUSEHOLD": {
+    "actual": 1478,
+    "forecast": 1509
+   },
+   "date": "2016-05-26",
+   "event": null,
+   "snap": 0
+  },
+  {
+   "FOODS": {
+    "actual": 3717,
+    "forecast": 3578
+   },
+   "HOBBIES": {
+    "actual": 545,
+    "forecast": 587
+   },
+   "HOUSEHOLD": {
+    "actual": 1494,
+    "forecast": 1650
+   },
+   "date": "2016-05-27",
+   "event": null,
+   "snap": 0
+  },
+  {
+   "FOODS": {
+    "actual": 4127,
+    "forecast": 4281
+   },
+   "HOBBIES": {
+    "actual": 458,
+    "forecast": 678
+   },
+   "HOUSEHOLD": {
+    "actual": 1692,
+    "forecast": 2094
+   },
+   "date": "2016-05-28",
+   "event": null,
+   "snap": 0
+  },
+  {
+   "FOODS": {
+    "actual": 4092,
+    "forecast": 4692
+   },
+   "HOBBIES": {
+    "actual": 658,
+    "forecast": 699
+   },
+   "HOUSEHOLD": {
+    "actual": 1755,
+    "forecast": 2234
+   },
+   "date": "2016-05-29",
+   "event": null,
+   "snap": 0
+  },
+  {
+   "FOODS": {
+    "actual": 3979,
+    "forecast": 4190
+   },
+   "HOBBIES": {
+    "actual": 601,
+    "forecast": 627
+   },
+   "HOUSEHOLD": {
+    "actual": 1868,
+    "forecast": 2080
+   },
+   "date": "2016-05-30",
+   "event": "MemorialDay",
+   "snap": 0
+  },
+  {
+   "FOODS": {
+    "actual": 3587,
+    "forecast": 3666
+   },
+   "HOBBIES": {
+    "actual": 496,
+    "forecast": 574
+   },
+   "HOUSEHOLD": {
+    "actual": 1632,
+    "forecast": 1616
+   },
+   "date": "2016-05-31",
+   "event": null,
+   "snap": 0
+  },
+  {
+   "FOODS": {
+    "actual": 3732,
+    "forecast": 4068
+   },
+   "HOBBIES": {
+    "actual": 501,
+    "forecast": 613
+   },
+   "HOUSEHOLD": {
+    "actual": 1575,
+    "forecast": 1671
+   },
+   "date": "2016-06-01",
+   "event": null,
+   "snap": 1
+  },
+  {
+   "FOODS": {
+    "actual": 3350,
+    "forecast": 3938
+   },
+   "HOBBIES": {
+    "actual": 520,
+    "forecast": 596
+   },
+   "HOUSEHOLD": {
+    "actual": 1529,
+    "forecast": 1712
+   },
+   "date": "2016-06-02",
+   "event": "NBAFinalsStart",
+   "snap": 1
+  },
+  {
+   "FOODS": {
+    "actual": 3972,
+    "forecast": 4323
+   },
+   "HOBBIES": {
+    "actual": 573,
+    "forecast": 645
+   },
+   "HOUSEHOLD": {
+    "actual": 1599,
+    "forecast": 1843
+   },
+   "date": "2016-06-03",
+   "event": null,
+   "snap": 1
+  },
+  {
+   "FOODS": {
+    "actual": 4740,
+    "forecast": 5050
+   },
+   "HOBBIES": {
+    "actual": 695,
+    "forecast": 718
+   },
+   "HOUSEHOLD": {
+    "actual": 1875,
+    "forecast": 2254
+   },
+   "date": "2016-06-04",
+   "event": null,
+   "snap": 1
+  },
+  {
+   "FOODS": {
+    "actual": 5059,
+    "forecast": 5397
+   },
+   "HOBBIES": {
+    "actual": 640,
+    "forecast": 722
+   },
+   "HOUSEHOLD": {
+    "actual": 2196,
+    "forecast": 2304
+   },
+   "date": "2016-06-05",
+   "event": null,
+   "snap": 1
+  },
+  {
+   "FOODS": {
+    "actual": 3722,
+    "forecast": 4675
+   },
+   "HOBBIES": {
+    "actual": 488,
+    "forecast": 598
+   },
+   "HOUSEHOLD": {
+    "actual": 1593,
+    "forecast": 1907
+   },
+   "date": "2016-06-06",
+   "event": null,
+   "snap": 1
+  },
+  {
+   "FOODS": {
+    "actual": 4360,
+    "forecast": 4343
+   },
+   "HOBBIES": {
+    "actual": 551,
+    "forecast": 541
+   },
+   "HOUSEHOLD": {
+    "actual": 1479,
+    "forecast": 1687
+   },
+   "date": "2016-06-07",
+   "event": "Ramadan starts",
+   "snap": 1
+  },
+  {
+   "FOODS": {
+    "actual": 4092,
+    "forecast": 4150
+   },
+   "HOBBIES": {
+    "actual": 492,
+    "forecast": 570
+   },
+   "HOUSEHOLD": {
+    "actual": 1655,
+    "forecast": 1667
+   },
+   "date": "2016-06-08",
+   "event": null,
+   "snap": 1
+  },
+  {
+   "FOODS": {
+    "actual": 3791,
+    "forecast": 4053
+   },
+   "HOBBIES": {
+    "actual": 520,
+    "forecast": 559
+   },
+   "HOUSEHOLD": {
+    "actual": 1578,
+    "forecast": 1616
+   },
+   "date": "2016-06-09",
+   "event": null,
+   "snap": 1
+  },
+  {
+   "FOODS": {
+    "actual": 4013,
+    "forecast": 4346
+   },
+   "HOBBIES": {
+    "actual": 549,
+    "forecast": 592
+   },
+   "HOUSEHOLD": {
+    "actual": 1569,
+    "forecast": 1782
+   },
+   "date": "2016-06-10",
+   "event": null,
+   "snap": 1
+  },
+  {
+   "FOODS": {
+    "actual": 4445,
+    "forecast": 4784
+   },
+   "HOBBIES": {
+    "actual": 602,
+    "forecast": 683
+   },
+   "HOUSEHOLD": {
+    "actual": 2059,
+    "forecast": 2141
+   },
+   "date": "2016-06-11",
+   "event": null,
+   "snap": 0
+  },
+  {
+   "FOODS": {
+    "actual": 4766,
+    "forecast": 5154
+   },
+   "HOBBIES": {
+    "actual": 654,
+    "forecast": 713
+   },
+   "HOUSEHOLD": {
+    "actual": 2069,
+    "forecast": 2262
+   },
+   "date": "2016-06-12",
+   "event": null,
+   "snap": 0
+  },
+  {
+   "FOODS": {
+    "actual": 3829,
+    "forecast": 4350
+   },
+   "HOBBIES": {
+    "actual": 479,
+    "forecast": 577
+   },
+   "HOUSEHOLD": {
+    "actual": 1676,
+    "forecast": 1835
+   },
+   "date": "2016-06-13",
+   "event": null,
+   "snap": 0
+  },
+  {
+   "FOODS": {
+    "actual": 3251,
+    "forecast": 3863
+   },
+   "HOBBIES": {
+    "actual": 596,
+    "forecast": 564
+   },
+   "HOUSEHOLD": {
+    "actual": 1574,
+    "forecast": 1626
+   },
+   "date": "2016-06-14",
+   "event": null,
+   "snap": 0
+  },
+  {
+   "FOODS": {
+    "actual": 3199,
+    "forecast": 3768
+   },
+   "HOBBIES": {
+    "actual": 529,
+    "forecast": 566
+   },
+   "HOUSEHOLD": {
+    "actual": 1512,
+    "forecast": 1558
+   },
+   "date": "2016-06-15",
+   "event": null,
+   "snap": 0
+  },
+  {
+   "FOODS": {
+    "actual": 3321,
+    "forecast": 3745
+   },
+   "HOBBIES": {
+    "actual": 604,
+    "forecast": 548
+   },
+   "HOUSEHOLD": {
+    "actual": 1333,
+    "forecast": 1559
+   },
+   "date": "2016-06-16",
+   "event": null,
+   "snap": 0
+  },
+  {
+   "FOODS": {
+    "actual": 3580,
+    "forecast": 3954
+   },
+   "HOBBIES": {
+    "actual": 563,
+    "forecast": 588
+   },
+   "HOUSEHOLD": {
+    "actual": 1515,
+    "forecast": 1696
+   },
+   "date": "2016-06-17",
+   "event": null,
+   "snap": 0
+  },
+  {
+   "FOODS": {
+    "actual": 4280,
+    "forecast": 4790
+   },
+   "HOBBIES": {
+    "actual": 767,
+    "forecast": 702
+   },
+   "HOUSEHOLD": {
+    "actual": 1923,
+    "forecast": 2158
+   },
+   "date": "2016-06-18",
+   "event": null,
+   "snap": 0
+  },
+  {
+   "FOODS": {
+    "actual": 4367,
+    "forecast": 4608
+   },
+   "HOBBIES": {
+    "actual": 627,
+    "forecast": 638
+   },
+   "HOUSEHOLD": {
+    "actual": 1812,
+    "forecast": 1946
+   },
+   "date": "2016-06-19",
+   "event": "NBAFinalsEnd",
+   "snap": 0
+  }
+ ],
+ "horizon": 28,
+ "model": "Ансамбль",
+ "snap": true,
+ "store": "CA_3",
+ "store_name": "Каліфорнія, магазин 3",
+ "totals": {
+  "FOODS": {
+   "actual": 109822,
+   "forecast": 117920,
+   "recommended_stock_90": 134219,
+   "wape_pct": 8.34
+  },
+  "HOBBIES": {
+   "actual": 15859,
+   "forecast": 17142,
+   "recommended_stock_90": 21241,
+   "wape_pct": 10.52
+  },
+  "HOUSEHOLD": {
+   "actual": 46950,
+   "forecast": 51308,
+   "recommended_stock_90": 58822,
+   "wape_pct": 9.57
+  }
+ },
+ "trained_until": "2016-05-22"
+}

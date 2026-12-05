@@ -1,0 +1,20 @@
+[theme]
+base = "light"
+primaryColor = "#E8457F"
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#F1F8FC"
+textColor = "#1D1438"
+font = "Jost:https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500;600&display=swap"
+baseRadius = "6px"
+borderColor = "#DCE6EE"
+showWidgetBorder = true
+chartCategoricalColors = ["#E8457F", "#6C3FD1", "#009FD4", "#FF8A3D"]
+
+[theme.sidebar]
+backgroundColor = "#F1F8FC"
+
+[client]
+toolbarMode = "minimal"
+
+[browser]
+gatherUsageStats = false
